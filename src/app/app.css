@@ -1,0 +1,65 @@
+body {
+  background-color: #f4f4f4;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Centralização do conteúdo */
+:host {
+  display: block;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Espaçamento do título */
+h1 {
+  margin-bottom: 10px;
+}
+
+h3 {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* Seções */
+section {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+/* Linha divisória */
+h2 {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+a:hover {
+  color: #0056b3;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #777;
+}
